@@ -21,7 +21,7 @@ jobs:
         key: ${{ secrets.EC2_SSH_KEY }}
         script: |
           rm -rf sample-app
-          git clone https://github.com/MAGESH137/githubworkflowdoc.git
+          git clone https://github.com/Titusjo18/rep2.git
           cd sample-app/backend
           npm install
           pm2 stop all || true
